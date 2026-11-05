@@ -1,0 +1,10 @@
+# never share these
+SECRET_*
+sticks.csv
+wiped.csv
+collected/
+# exam papers stay private
+papers/A/*
+papers/B/*
+!papers/A/.gitkeep
+!papers/B/.gitkeep
