@@ -1,6 +1,6 @@
-# Exam USB kit
+# boot-and-sweat
 
-Scripts that turn ordinary USB sticks into **locked-down lab-exam sticks**. A student boots their own
+An exam USB kit: scripts that turn ordinary USB sticks into **locked-down lab-exam sticks**. A student boots their own
 laptop (or a lab PC) from the stick and gets a small Ubuntu 24.04 desktop with:
 
 - Geany (auto-indent, autosave every 20 s; Build uses `gcc -std=c11 -Wall -Wextra -Werror -g -O0`),
